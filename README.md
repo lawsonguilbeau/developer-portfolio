@@ -4,9 +4,11 @@ Lawson Guilbeau's personal developer portfolio showcases his frontend work, resu
 
 **Live site:** [Developer Portfolio](https://portfolio-2-mauve-mu.vercel.app/)
 
-## Project Overview & Screenshot/GIF
+## Project Overview & Screenshot
 
 This responsive static portfolio includes a project gallery, dark/light contrast toggle, animated background shapes, a resume link, social links, and an EmailJS-powered contact modal.
+
+<img width="1879" height="882" alt="image" src="https://github.com/user-attachments/assets/16e34784-fdbf-4c1f-8c2c-9a1da99592bb" />
 
 <!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
